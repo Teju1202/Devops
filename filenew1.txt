@@ -1,1 +1,2 @@
 This is a new commit for config file
+this is second line
